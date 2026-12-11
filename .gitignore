@@ -1,0 +1,30 @@
+# Secrets & environment
+.env
+.venv/
+venv/
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data, model caches & experiment outputs
+data/
+outputs/
+models/
+checkpoints/
+wandb/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Notebooks & OS/IDE artifacts
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
